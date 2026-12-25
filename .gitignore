@@ -37,7 +37,21 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
-example
+# editor & AI tooling
+.claude/
+.vscode/
+CLAUDE.md
+AGENTS.md
+
+# test coverage
+coverage/
+
+# Android build artifacts
+*.apk
+*.aab
+
+# Windows
+Thumbs.db
 
 # generated native folders
 /ios
